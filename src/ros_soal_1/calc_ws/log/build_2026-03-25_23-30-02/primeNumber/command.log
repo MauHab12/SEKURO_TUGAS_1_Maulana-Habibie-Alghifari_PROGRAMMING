@@ -1,0 +1,2 @@
+Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber

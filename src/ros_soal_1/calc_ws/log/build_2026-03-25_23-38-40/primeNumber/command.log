@@ -1,0 +1,6 @@
+Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber
+Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber

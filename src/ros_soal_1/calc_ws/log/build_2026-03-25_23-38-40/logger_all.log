@@ -1,0 +1,145 @@
+[0.573s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.573s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x78fa296518a0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x78fa29650c40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x78fa29650c40>>, mixin_verb=('build',))
+[1.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.284s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.285s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mauhab12/URO/calc_ws'
+[1.291s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.294s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.295s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.355s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.355s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.355s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.355s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.355s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.356s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.356s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.357s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.357s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.358s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.361s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.362s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.365s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.365s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.365s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extensions ['ignore', 'ignore_ament_install']
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extension 'ignore'
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extension 'ignore_ament_install'
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extensions ['colcon_pkg']
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extension 'colcon_pkg'
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extensions ['colcon_meta']
+[1.366s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extension 'colcon_meta'
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extensions ['ros']
+[1.367s] Level 1:colcon.colcon_core.package_identification:_identify(src/primeNumber) by extension 'ros'
+[1.380s] DEBUG:colcon.colcon_core.package_identification:Package 'src/primeNumber' with type 'ros.ament_cmake' and name 'primeNumber'
+[1.380s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.380s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.380s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.380s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.484s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.484s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.495s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/mauhab12/URO/calc_ws/install
+[1.499s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[1.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.629s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_args' from command line to 'None'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_target' from command line to 'None'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_clean_cache' from command line to 'False'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_clean_first' from command line to 'False'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'cmake_force_configure' from command line to 'False'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'ament_cmake_args' from command line to 'None'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'catkin_cmake_args' from command line to 'None'
+[1.631s] Level 5:colcon.colcon_core.verb:set package 'primeNumber' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.632s] DEBUG:colcon.colcon_core.verb:Building package 'primeNumber' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mauhab12/URO/calc_ws/build/primeNumber', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mauhab12/URO/calc_ws/install/primeNumber', 'merge_install': False, 'path': '/home/mauhab12/URO/calc_ws/src/primeNumber', 'symlink_install': False, 'test_result_base': None}
+[1.632s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.399s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.408s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mauhab12/URO/calc_ws/src/primeNumber' with build type 'ament_cmake'
+[3.409s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mauhab12/URO/calc_ws/src/primeNumber'
+[3.415s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.416s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.416s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+[12.573s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+[12.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+[59.347s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+[59.361s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber
+[59.392s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(primeNumber)
+[59.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber
+[59.397s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber' for CMake module files
+[59.397s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber' for CMake config files
+[59.398s] Level 1:colcon.colcon_core.shell:create_environment_hook('primeNumber', 'cmake_prefix_path')
+[59.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.ps1'
+[59.400s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.dsv'
+[59.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.sh'
+[59.402s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib'
+[59.402s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/bin'
+[59.403s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib/pkgconfig/primeNumber.pc'
+[59.403s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib/python3.10/site-packages'
+[59.403s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/bin'
+[59.404s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.ps1'
+[59.405s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.dsv'
+[59.405s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.sh'
+[59.406s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.bash'
+[59.407s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.zsh'
+[59.408s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mauhab12/URO/calc_ws/install/primeNumber/share/colcon-core/packages/primeNumber)
+[59.409s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(primeNumber)
+[59.409s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber' for CMake module files
+[59.410s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber' for CMake config files
+[59.410s] Level 1:colcon.colcon_core.shell:create_environment_hook('primeNumber', 'cmake_prefix_path')
+[59.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.ps1'
+[59.411s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.dsv'
+[59.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/hook/cmake_prefix_path.sh'
+[59.412s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib'
+[59.412s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/bin'
+[59.412s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib/pkgconfig/primeNumber.pc'
+[59.413s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/lib/python3.10/site-packages'
+[59.413s] Level 1:colcon.colcon_core.environment:checking '/home/mauhab12/URO/calc_ws/install/primeNumber/bin'
+[59.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.ps1'
+[59.414s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.dsv'
+[59.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.sh'
+[59.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.bash'
+[59.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.zsh'
+[59.417s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mauhab12/URO/calc_ws/install/primeNumber/share/colcon-core/packages/primeNumber)
+[59.418s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[59.419s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[59.419s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[59.419s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[59.464s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[59.465s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[59.465s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[59.465s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[59.466s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[59.467s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[59.467s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mauhab12/URO/calc_ws/install/local_setup.ps1'
+[59.469s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mauhab12/URO/calc_ws/install/_local_setup_util_ps1.py'
+[59.471s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mauhab12/URO/calc_ws/install/setup.ps1'
+[59.473s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mauhab12/URO/calc_ws/install/local_setup.sh'
+[59.474s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mauhab12/URO/calc_ws/install/_local_setup_util_sh.py'
+[59.476s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mauhab12/URO/calc_ws/install/setup.sh'
+[59.477s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mauhab12/URO/calc_ws/install/local_setup.bash'
+[59.478s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mauhab12/URO/calc_ws/install/setup.bash'
+[59.480s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mauhab12/URO/calc_ws/install/local_setup.zsh'
+[59.482s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mauhab12/URO/calc_ws/install/setup.zsh'

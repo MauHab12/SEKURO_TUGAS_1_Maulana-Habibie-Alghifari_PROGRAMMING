@@ -1,0 +1,1 @@
+/home/mauhab12/soal_cmake/bin/main

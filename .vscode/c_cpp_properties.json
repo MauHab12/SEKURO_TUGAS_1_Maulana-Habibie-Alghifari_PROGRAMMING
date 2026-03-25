@@ -1,0 +1,14 @@
+{
+    "configurations": [
+    {
+      "name": "MinGW64",
+      "compilerPath": "C:/msys64/mingw64/bin/g++.exe",
+      "includePath": [
+        "C:/msys64/mingw64/include/**",
+        "${workspaceFolder}/**"
+      ],
+      "intelliSenseMode": "windows-gcc-x64"
+    }
+  ],
+  "version": 4
+}

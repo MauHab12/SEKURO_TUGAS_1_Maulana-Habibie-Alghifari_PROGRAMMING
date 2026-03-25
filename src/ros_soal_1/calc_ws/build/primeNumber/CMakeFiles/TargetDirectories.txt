@@ -1,0 +1,11 @@
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/uninstall.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/primeNumber_uninstall.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/numberGene.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/searchPrime.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/test.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/edit_cache.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/rebuild_cache.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/list_install_components.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/install.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/install/local.dir
+/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/install/strip.dir

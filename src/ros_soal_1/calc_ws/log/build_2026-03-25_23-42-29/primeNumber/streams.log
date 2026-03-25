@@ -1,0 +1,49 @@
+[0.037s] Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber
+[0.420s] -- The C compiler identification is GNU 11.4.0
+[1.291s] -- The CXX compiler identification is GNU 11.4.0
+[1.881s] -- Detecting C compiler ABI info
+[2.030s] -- Detecting C compiler ABI info - done
+[2.037s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.038s] -- Detecting C compile features
+[2.038s] -- Detecting C compile features - done
+[2.042s] -- Detecting CXX compiler ABI info
+[2.191s] -- Detecting CXX compiler ABI info - done
+[2.200s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.200s] -- Detecting CXX compile features
+[2.201s] -- Detecting CXX compile features - done
+[2.205s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.393s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.552s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[2.647s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.652s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.662s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.679s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.697s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.750s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.754s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.324s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.916s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.543s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.563s] -- Looking for pthread.h
+[6.742s] -- Looking for pthread.h - found
+[6.742s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.876s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.877s] -- Found Threads: TRUE  
+[6.937s] [31mCMake Error at CMakeLists.txt:18 (install):
+[6.937s]   install TARGETS given target "prime_search" which does not exist.
+[6.937s] 
+[6.937s] [0m
+[6.939s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.997s] WARNING: Package name "primeNumber" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[7.031s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.031s] -- Configured cppcheck include dirs: 
+[7.031s] -- Configured cppcheck exclude dirs and/or files: 
+[7.032s] -- Added test 'flake8' to check Python code syntax and style conventions
+[7.034s] -- Added test 'lint_cmake' to check CMake code style
+[7.036s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[7.038s] -- Added test 'uncrustify' to check C / C++ code style
+[7.038s] -- Configured uncrustify additional arguments: 
+[7.039s] -- Added test 'xmllint' to check XML markup files
+[7.041s] -- Configuring incomplete, errors occurred!
+[7.041s] See also "/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/CMakeOutput.log".
+[7.056s] Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mauhab12/URO/calc_ws/src/primeNumber -DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber

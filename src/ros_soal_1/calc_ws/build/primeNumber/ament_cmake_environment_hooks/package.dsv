@@ -1,0 +1,4 @@
+source;share/primeNumber/local_setup.bash
+source;share/primeNumber/local_setup.dsv
+source;share/primeNumber/local_setup.sh
+source;share/primeNumber/local_setup.zsh

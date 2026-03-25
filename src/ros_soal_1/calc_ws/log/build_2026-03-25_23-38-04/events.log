@@ -1,0 +1,163 @@
+[0.000000] (-) TimerEvent: {}
+[0.000716] (primeNumber) JobQueued: {'identifier': 'primeNumber', 'dependencies': OrderedDict()}
+[0.007766] (primeNumber) JobStarted: {'identifier': 'primeNumber'}
+[0.037703] (primeNumber) JobProgress: {'identifier': 'primeNumber', 'progress': 'cmake'}
+[0.044741] (primeNumber) Command: {'cmd': ['/usr/bin/cmake', '/home/mauhab12/URO/calc_ws/src/primeNumber', '-DCMAKE_INSTALL_PREFIX=/home/mauhab12/URO/calc_ws/install/primeNumber'], 'cwd': '/home/mauhab12/URO/calc_ws/build/primeNumber', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mauhab12'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mauhab12'), ('OLDPWD', '/home/mauhab12/URO/calc_ws/src'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/mauhab12/URO/calc_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mauhab12'), ('NAME', 'HabzzzGear'), ('WSL_INTEROP', '/run/WSL/324_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/Program Files (x86)/Dev-Cpp/MinGW64/bin:/mnt/c/Program Files/dotnet/:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/Lenovo/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/JetBrains/PyCharm Community Edition 2022.2.1/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/Lenovo/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/Lenovo/.dotnet/tools:/mnt/c/Users/Lenovo/AppData/Roaming/npm:/mnt/c/Users/Lenovo/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/Lenovo/AppData/Local/PowerToys/DSCModules/:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/mauhab12/URO/calc_ws/install/primeNumber:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/mauhab12/URO/calc_ws/build/primeNumber'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/mauhab12/URO/calc_ws/install/primeNumber:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.103341] (-) TimerEvent: {}
+[0.204140] (-) TimerEvent: {}
+[0.314656] (-) TimerEvent: {}
+[0.362699] (primeNumber) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.414819] (-) TimerEvent: {}
+[0.515279] (-) TimerEvent: {}
+[0.617282] (-) TimerEvent: {}
+[0.720441] (-) TimerEvent: {}
+[0.827326] (-) TimerEvent: {}
+[0.927721] (-) TimerEvent: {}
+[1.031322] (-) TimerEvent: {}
+[1.057915] (primeNumber) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.132632] (-) TimerEvent: {}
+[1.237627] (-) TimerEvent: {}
+[1.340848] (-) TimerEvent: {}
+[1.443124] (-) TimerEvent: {}
+[1.453413] (primeNumber) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.543367] (-) TimerEvent: {}
+[1.643914] (-) TimerEvent: {}
+[1.744325] (-) TimerEvent: {}
+[1.844916] (-) TimerEvent: {}
+[1.947438] (-) TimerEvent: {}
+[1.976821] (primeNumber) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.997676] (primeNumber) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.001458] (primeNumber) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.001730] (primeNumber) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.008194] (primeNumber) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.051333] (-) TimerEvent: {}
+[2.151853] (-) TimerEvent: {}
+[2.252265] (-) TimerEvent: {}
+[2.352910] (-) TimerEvent: {}
+[2.384693] (primeNumber) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.411335] (primeNumber) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.411818] (primeNumber) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.412124] (primeNumber) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.418176] (primeNumber) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.453074] (-) TimerEvent: {}
+[2.557233] (-) TimerEvent: {}
+[2.661417] (-) TimerEvent: {}
+[2.763044] (-) TimerEvent: {}
+[2.847078] (primeNumber) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.867327] (-) TimerEvent: {}
+[2.967999] (-) TimerEvent: {}
+[3.068405] (-) TimerEvent: {}
+[3.124680] (primeNumber) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.168503] (-) TimerEvent: {}
+[3.268890] (-) TimerEvent: {}
+[3.371433] (-) TimerEvent: {}
+[3.375420] (primeNumber) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.385575] (primeNumber) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.410576] (primeNumber) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.471385] (primeNumber) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.471668] (-) TimerEvent: {}
+[3.517045] (primeNumber) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.571875] (-) TimerEvent: {}
+[3.674345] (-) TimerEvent: {}
+[3.678481] (primeNumber) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.690084] (primeNumber) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.774613] (-) TimerEvent: {}
+[3.879575] (-) TimerEvent: {}
+[3.980055] (-) TimerEvent: {}
+[4.080515] (-) TimerEvent: {}
+[4.183491] (-) TimerEvent: {}
+[4.284300] (-) TimerEvent: {}
+[4.384753] (-) TimerEvent: {}
+[4.487751] (-) TimerEvent: {}
+[4.588275] (-) TimerEvent: {}
+[4.691409] (-) TimerEvent: {}
+[4.791854] (-) TimerEvent: {}
+[4.892356] (-) TimerEvent: {}
+[4.995421] (-) TimerEvent: {}
+[5.111672] (-) TimerEvent: {}
+[5.212140] (-) TimerEvent: {}
+[5.312652] (-) TimerEvent: {}
+[5.413528] (-) TimerEvent: {}
+[5.506160] (primeNumber) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[5.513697] (-) TimerEvent: {}
+[5.614846] (-) TimerEvent: {}
+[5.715474] (-) TimerEvent: {}
+[5.815971] (-) TimerEvent: {}
+[5.916604] (-) TimerEvent: {}
+[6.017090] (-) TimerEvent: {}
+[6.117786] (-) TimerEvent: {}
+[6.218247] (-) TimerEvent: {}
+[6.318741] (-) TimerEvent: {}
+[6.419217] (-) TimerEvent: {}
+[6.519717] (-) TimerEvent: {}
+[6.620252] (-) TimerEvent: {}
+[6.726994] (-) TimerEvent: {}
+[6.963008] (-) TimerEvent: {}
+[7.023206] (primeNumber) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[7.063133] (-) TimerEvent: {}
+[7.163519] (-) TimerEvent: {}
+[7.263871] (-) TimerEvent: {}
+[7.364310] (-) TimerEvent: {}
+[7.464675] (-) TimerEvent: {}
+[7.565111] (-) TimerEvent: {}
+[7.665603] (-) TimerEvent: {}
+[7.766129] (-) TimerEvent: {}
+[7.866735] (-) TimerEvent: {}
+[7.967136] (-) TimerEvent: {}
+[8.068359] (-) TimerEvent: {}
+[8.169006] (-) TimerEvent: {}
+[8.269466] (-) TimerEvent: {}
+[8.371594] (-) TimerEvent: {}
+[8.472164] (-) TimerEvent: {}
+[8.575576] (-) TimerEvent: {}
+[8.677069] (-) TimerEvent: {}
+[8.777533] (-) TimerEvent: {}
+[8.879684] (-) TimerEvent: {}
+[8.980656] (-) TimerEvent: {}
+[9.083355] (-) TimerEvent: {}
+[9.183745] (-) TimerEvent: {}
+[9.285251] (-) TimerEvent: {}
+[9.386271] (-) TimerEvent: {}
+[9.487347] (-) TimerEvent: {}
+[9.588015] (-) TimerEvent: {}
+[9.689109] (-) TimerEvent: {}
+[9.789541] (-) TimerEvent: {}
+[9.829205] (primeNumber) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[9.856882] (primeNumber) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[9.891326] (-) TimerEvent: {}
+[9.991683] (-) TimerEvent: {}
+[10.092061] (-) TimerEvent: {}
+[10.161375] (primeNumber) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[10.166008] (primeNumber) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.192200] (-) TimerEvent: {}
+[10.294640] (-) TimerEvent: {}
+[10.395200] (-) TimerEvent: {}
+[10.495809] (-) TimerEvent: {}
+[10.510151] (primeNumber) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[10.513857] (primeNumber) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[10.596506] (-) TimerEvent: {}
+[10.697850] (-) TimerEvent: {}
+[10.752975] (primeNumber) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:18 (install):\n'}
+[10.753287] (primeNumber) StderrLine: {'line': b'  install TARGETS given target "number_gene" which does not exist.\n'}
+[10.753444] (primeNumber) StderrLine: {'line': b'\n'}
+[10.753621] (primeNumber) StderrLine: {'line': b'\x1b[0m\n'}
+[10.754933] (primeNumber) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[10.798453] (-) TimerEvent: {}
+[10.900707] (-) TimerEvent: {}
+[10.943059] (primeNumber) StderrLine: {'line': b'WARNING: Package name "primeNumber" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.\n'}
+[11.000899] (-) TimerEvent: {}
+[11.019693] (primeNumber) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[11.022146] (primeNumber) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[11.022380] (primeNumber) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[11.022669] (primeNumber) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[11.025054] (primeNumber) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[11.027343] (primeNumber) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[11.032015] (primeNumber) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[11.032290] (primeNumber) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[11.033752] (primeNumber) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[11.037506] (primeNumber) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[11.037822] (primeNumber) StdoutLine: {'line': b'See also "/home/mauhab12/URO/calc_ws/build/primeNumber/CMakeFiles/CMakeOutput.log".\n'}
+[11.066405] (primeNumber) CommandEnded: {'returncode': 1}
+[11.103440] (-) TimerEvent: {}
+[11.128019] (primeNumber) JobEnded: {'identifier': 'primeNumber', 'rc': 1}
+[11.130023] (-) EventReactorShutdown: {}

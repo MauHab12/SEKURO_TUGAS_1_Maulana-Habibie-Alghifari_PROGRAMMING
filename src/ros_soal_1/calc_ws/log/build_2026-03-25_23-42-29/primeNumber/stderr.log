@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:18 (install):
+  install TARGETS given target "prime_search" which does not exist.
+
+[0m
+WARNING: Package name "primeNumber" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.

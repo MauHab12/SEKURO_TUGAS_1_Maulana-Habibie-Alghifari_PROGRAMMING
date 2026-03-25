@@ -1,0 +1,31 @@
+[0.088s] Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+[0.372s] [35m[1mConsolidate compiler generated dependencies of target numberGene[0m
+[0.454s] [35m[1mConsolidate compiler generated dependencies of target searchPrime[0m
+[0.521s] [ 50%] Built target numberGene
+[0.574s] [ 75%] [32mBuilding CXX object CMakeFiles/searchPrime.dir/src/searchPrime.cpp.o[0m
+[36.136s] [100%] [32m[1mLinking CXX executable searchPrime[0m
+[37.457s] [100%] Built target searchPrime
+[37.487s] Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mauhab12/URO/calc_ws/build/primeNumber -- -j4 -l4
+[37.519s] Invoking command in '/home/mauhab12/URO/calc_ws/build/primeNumber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber
+[37.534s] -- Install configuration: ""
+[37.535s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/lib/primeNumber/numberGene
+[37.538s] -- Installing: /home/mauhab12/URO/calc_ws/install/primeNumber/lib/primeNumber/searchPrime
+[37.550s] -- Set runtime path of "/home/mauhab12/URO/calc_ws/install/primeNumber/lib/primeNumber/searchPrime" to ""
+[37.550s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/launch
+[37.551s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/launch/run_nodes.launch.py
+[37.551s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/ament_index/resource_index/package_run_dependencies/primeNumber
+[37.551s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/ament_index/resource_index/parent_prefix_path/primeNumber
+[37.554s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/environment/ament_prefix_path.sh
+[37.556s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/environment/ament_prefix_path.dsv
+[37.556s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/environment/path.sh
+[37.556s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/environment/path.dsv
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/local_setup.bash
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/local_setup.sh
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/local_setup.zsh
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/local_setup.dsv
+[37.557s] -- Installing: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.dsv
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/ament_index/resource_index/packages/primeNumber
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/cmake/primeNumberConfig.cmake
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/cmake/primeNumberConfig-version.cmake
+[37.557s] -- Up-to-date: /home/mauhab12/URO/calc_ws/install/primeNumber/share/primeNumber/package.xml
+[37.562s] Invoked command in '/home/mauhab12/URO/calc_ws/build/primeNumber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mauhab12/URO/calc_ws/build/primeNumber

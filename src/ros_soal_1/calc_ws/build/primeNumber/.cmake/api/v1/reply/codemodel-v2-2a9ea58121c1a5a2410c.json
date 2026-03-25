@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-edc103b8b7c4f78353c7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "primeNumber",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "numberGene::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-numberGene-17e546b4f646d03654c8.json",
+					"name" : "numberGene",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "primeNumber_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-primeNumber_uninstall-67408ecb5e1aa3208caa.json",
+					"name" : "primeNumber_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "searchPrime::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-searchPrime-d9b06b391ef65ef790a6.json",
+					"name" : "searchPrime",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-28f61cabe9e23d7b345c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/mauhab12/URO/calc_ws/build/primeNumber",
+		"source" : "/home/mauhab12/URO/calc_ws/src/primeNumber"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
